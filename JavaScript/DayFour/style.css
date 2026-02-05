@@ -1,0 +1,55 @@
+*{
+
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+}
+/* .main-container{
+
+
+    height: 400px;
+
+    width:500px;
+
+    background-color: aquamarine;
+
+    margin: auto;
+} */
+
+.main-container{
+
+    height: 400px;
+
+    margin: auto;
+
+    margin-top:10rem;
+
+    width:550px;
+
+    background-color: dimgrey;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 2rem;
+
+    align-items: center;
+
+    justify-content: center;
+
+
+}
+input{
+
+    padding:8px 12px;
+
+}
+button{
+
+    padding:8px 12px;
+
+    font-size: 16px;
+
+}
